@@ -1,5 +1,6 @@
 {
     "allowedHeaders": [
+        "volt-fingerprint",
         "appleware-ios",
         "wave-fingerprint",
         "flux-fingerprint",

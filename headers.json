@@ -2,6 +2,7 @@
     "allowedHeaders": [
         "volt-fingerprint",
         "appleware-ios",
+        "syn-fingerprint",
         "wave-fingerprint",
         "flux-fingerprint",
         "seriality-fingerprint",
